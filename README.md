@@ -1,3 +1,18 @@
+# Cuidando de Quem Amamos (Ebook_Web)
+
+**EN — Accessible health e-books for palliative-care families.** Interactive platform
+that turns health content into accessible, educational experiences for families and
+caregivers in palliative care. React + Vite; live site linked below. Status: public
+archive of the UFN project — last repository update recorded in March 2026, not under
+active development here. Run locally: `npm install && npm run dev` (Node.js 18+).
+License: the README below states MIT, but there is no `LICENSE` file in the repository —
+treat reuse rights as unconfirmed until the project owners clarify.
+
+**PT — E-books de saúde em experiências educativas acessíveis** para famílias e
+cuidadores em cuidados paliativos. Status: arquivo público do projeto UFN. Detalhes abaixo.
+
+---
+
 <h1 align="center">📘 Cuidando de Quem Amamos</h1>
 
 <p align="center">
